@@ -1,6 +1,6 @@
 # import cv2
 # import numpy as np
-# from model_loader import load_model, classify_frame
+# from model_loader import load_model
 
 # # Load PyTorch model
 # model, device, transform = load_model("red_classifier.pth")
